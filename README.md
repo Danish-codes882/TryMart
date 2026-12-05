@@ -77,4 +77,4 @@
 
 ## 👨‍💻 Author & Repository Info
 - **Project Name**: TryMart
-- **Course**: Android Application Development (Java + XML) - Assignment 2
+- **Course**: Android Application Development (Java + XML) 
