@@ -1,0 +1,81 @@
+<resources>
+    <!-- General App Strings -->
+    <string name="app_name">TryMart</string>
+    <string name="app_tagline">Shop &amp; Virtual Try-On in AR</string>
+    <string name="search_hint">Search products or try in AR...</string>
+
+    <!-- Banner & Catalog Strings -->
+    <string name="banner_title">Virtual AR Try-On</string>
+    <string name="banner_subtitle">Experience products on camera before buying!</string>
+    <string name="btn_try_ar">📷 Launch AR Camera</string>
+    <string name="cat_eyewear">Glasses</string>
+    <string name="cat_watches">Watches</string>
+    <string name="cat_cosmetics">Makeup</string>
+    <string name="cat_apparel">Clothing</string>
+    <string name="product_1_title">Ray-Ban Aviator Glasses</string>
+    <string name="product_1_price">Rs. 4,999</string>
+    <string name="product_2_title">Luxury Chronograph Watch</string>
+    <string name="product_2_price">Rs. 12,500</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_loading">Loading TryMart...</string>
+
+    <!-- Login Screen -->
+    <string name="title_login">Welcome Back</string>
+    <string name="subtitle_login">Sign in to continue shopping on TryMart</string>
+    <string name="hint_email_username">Email or Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_goto_register">Don\'t have an account? Register</string>
+    <string name="btn_forgot_password">Forgot Password?</string>
+    <string name="err_empty_field">This field cannot be empty</string>
+    <string name="err_invalid_login">Invalid email or password</string>
+    <string name="msg_login_success">Login Successful!</string>
+
+    <!-- Register Screen -->
+    <string name="title_register">Create Account</string>
+    <string name="subtitle_register">Join TryMart to experience AR shopping</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_goto_login">Already have an account? Login</string>
+    <string name="err_invalid_email">Please enter a valid email address</string>
+    <string name="err_password_short">Password must be at least 6 characters</string>
+    <string name="err_password_mismatch">Passwords do not match</string>
+    <string name="msg_register_success">Account registered successfully!</string>
+
+    <!-- Forgot Password Screen -->
+    <string name="title_forgot_password">Forgot Password</string>
+    <string name="subtitle_forgot_password">Enter your registered email address to receive password recovery instructions.</string>
+    <string name="btn_send_recovery">Send Recovery Code</string>
+    <string name="msg_recovery_sent">Recovery link sent to your email!</string>
+
+    <!-- Reset Password Screen -->
+    <string name="title_reset_password">Reset Password</string>
+    <string name="subtitle_reset_password">Set a new strong password for your TryMart account.</string>
+    <string name="hint_new_password">New Password</string>
+    <string name="btn_reset_password">Reset Password</string>
+    <string name="msg_reset_success">Password reset successful! Please login.</string>
+
+    <!-- Dashboard Screen -->
+    <string name="title_dashboard">TryMart Dashboard</string>
+    <string name="welcome_user">Hello, Billal Ahmad!</string>
+    <string name="dashboard_subtitle">Select a module to explore:</string>
+    <string name="mod_ar_tryon">AR Try-On Camera</string>
+    <string name="mod_eyewear">Eyewear &amp; Glasses</string>
+    <string name="mod_watches">Watches &amp; Straps</string>
+    <string name="mod_cosmetics">Makeup &amp; Lipsticks</string>
+    <string name="mod_apparel">Clothing &amp; Apparel</string>
+    <string name="mod_cart">Cart &amp; Orders</string>
+    <string name="btn_profile">My Profile</string>
+
+    <!-- Profile Screen -->
+    <string name="title_profile">User Profile</string>
+    <string name="profile_name">Billal Ahmad</string>
+    <string name="profile_email">billal@trymart.com</string>
+    <string name="profile_phone">+92 300 1234567</string>
+    <string name="profile_membership">VIP Member - TryMart</string>
+    <string name="btn_logout">Logout</string>
+    <string name="msg_logout_success">Logged out successfully!</string>
+</resources>

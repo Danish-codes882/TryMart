@@ -1,0 +1,33 @@
+TRYMART - ANDROID APPLICATION DEVELOPMENT - ASSIGNMENT 3
+========================================================
+
+This project extends the supplied Assignment 2 TryMart application. It keeps the existing Java/XML authentication and profile activities and adds the Assignment 3 requirements to DashboardActivity.
+
+IMPLEMENTED REQUIREMENTS
+1. Adapter: ProductAdapter extends BaseAdapter and displays products in a ListView using row_product.xml.
+2. Data source: DashboardActivity.loadLocalProducts() loads an ArrayList of Product objects. This is an internal local data source, so no backend or internet is required.
+3. Options menu: Refresh products, My profile, Logout.
+4. Context menu: Long-press a product row to edit or delete it.
+5. Popup menu: Tap the three-dot control on a product row to view details or add it to cart.
+6. Tabs: All, Eyewear, Watches, Beauty, Clothing filter the displayed products.
+7. Navigation drawer: Product catalog, My orders, My profile.
+8. Click handlers: List item, popup, context, tab, drawer and options-menu actions are handled.
+
+OPEN IN ANDROID STUDIO
+1. Extract TryMart_Assignment3.zip to a normal folder.
+2. Open Android Studio and choose Open.
+3. Select the extracted TryMart folder (the folder containing settings.gradle.kts).
+4. Wait for Gradle sync. Internet may be required once to download the AndroidX DrawerLayout dependency.
+5. Select an emulator or connect an Android phone with USB debugging enabled.
+6. Press Run.
+
+DEMO CHECKLIST
+- Sign in through the existing login screen to reach the dashboard.
+- Tap each category tab and confirm the product list changes.
+- Tap the three dots on a product for its popup menu.
+- Long-press a product row for the context menu. Try Edit and Delete.
+- Tap the toolbar menu icon to open the navigation drawer.
+- Open the top-right overflow menu to test Refresh, My profile and Logout.
+
+IMPORTANT
+The supplied Assignment 2 authentication is a front-end demonstration. Login and registration are simulated locally, not connected to a secure authentication server. Product data is an in-memory ArrayList and edits/deletions reset when the app process is restarted. The cart and orders actions are demonstration feedback only. These choices satisfy the assignment's allowance for internal arrays/lists and do not introduce an unnecessary backend.
